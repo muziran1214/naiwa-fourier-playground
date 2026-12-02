@@ -14,7 +14,7 @@
 
 ## 浏览器互动版
 
-**双击打开https://muziran1214.github.io/naiwa-fourier-playground/web/index.html**，即可体验无需 Python、无需安装前端依赖的互动动画。请保留完整的 `web/` 文件夹。
+**点击[在线体验互动动画](https://muziran1214.github.io/naiwa-fourier-playground/web/index.html)**，无需安装 Python 或前端依赖。如需在本地打开，请保留完整的 `web/` 文件夹。
 
 - 播放、暂停、拖动进度或直接跳转四幕。
 - 实时调整 4–750 个傅里叶项，查看简化轮廓与精细描绘的差别。
